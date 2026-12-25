@@ -1,0 +1,6 @@
+{
+  "name": "panel-leidas",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.45.0" }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "panel-leidas",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    // Huella SHA-256 de la clave de Dani. La clave no está en el repositorio ni se puede deducir de aquí.
+    "KEY_HASH": "3f2df2e8e6d3faf87633096459c979daa924c8a0097f89966220cd491eec89c6",
+    "PANEL_ORIGIN": "https://danielmerce-sys.github.io"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "panel-leidas", "database_id": "dd9bdecc-0b05-45ec-918e-955f50598563" }
+  ]
+}
